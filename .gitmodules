@@ -1,0 +1,3 @@
+[submodule "MadAtlasGame"]
+	path = MadAtlasGame
+	url = https://github.com/shaunwest/MadAtlasGame.git
